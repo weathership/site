@@ -22,14 +22,18 @@ just web-deploy         # → dev (weathership.zndx.org)
 just web-release        # → production (weathership.org)
 ```
 
-The first deploy from any machine requires:
+The first deploy from any machine requires the Cloudflare keys
+declared in `secretspec.toml` (see [Secrets](./secrets.md)):
 
 ```sh
-pnpm exec wrangler login
+just secrets-import-env   # once: copy the keys already in this shell into .env
+just web-release          # runs wrangler under secretspec
 ```
 
-(Or set `CLOUDFLARE_API_TOKEN` in the environment — the dev shell picks
-it up via direnv.)
+`just web-deploy` / `just web-release` inject `CLOUDFLARE_API_TOKEN`
+and `CLOUDFLARE_ACCOUNT_ID` via `secretspec run`. They are the same
+names wrangler has always used. Alternative: `pnpm exec wrangler login`
+for an interactive OAuth session.
 
 ### CI
 
@@ -52,6 +56,9 @@ This is intentional: a `git push` to main never lands on production
 unattended; releases are deliberate.
 
 #### Required repository secrets
+
+Same names as `secretspec.toml`. In Actions they arrive as the `env`
+provider (job environment), not dotenv:
 
 - `CLOUDFLARE_API_TOKEN` — token with **Workers Scripts:Edit** scope on
   the account.

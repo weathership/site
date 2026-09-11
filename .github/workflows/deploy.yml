@@ -48,6 +48,7 @@ jobs:
         working-directory: web
         run: pnpm typecheck
 
+      # Same names as secretspec.toml (provider: env in CI).
       - name: Deploy to dev (weathership.zndx.org)
         if: github.event.inputs.target != 'production'
         working-directory: web

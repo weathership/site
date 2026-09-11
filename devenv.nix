@@ -11,7 +11,7 @@
     cloudflared
     librsvg
     optipng
-  ];
+  ] ++ lib.optional (pkgs ? secretspec) pkgs.secretspec;
 
   languages.python = {
     enable = true;

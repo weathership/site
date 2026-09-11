@@ -14,3 +14,4 @@
 
 - [DNS & subdomain](./operations/dns.md)
 - [Deploy](./operations/deploy.md)
+- [Secrets](./operations/secrets.md)

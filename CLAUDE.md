@@ -114,9 +114,14 @@ Custom domain bindings are set via the Cloudflare workers/domains API,
 not in `wrangler.jsonc`, matching the gaius pattern. See
 `docs/current/src/operations/dns.md` for command-level details.
 
-API tokens in the dev shell (via direnv):
+API tokens are declared in `secretspec.toml` (names only) and provided
+per environment (local dotenv `.env`, CI process env). Same names
+wrangler already uses. `just web-deploy` / `just web-release` run under
+`secretspec run`. See `docs/current/src/operations/secrets.md`.
+
 - `CLOUDFLARE_API_TOKEN` — account-scoped; deploys workers, manages
   custom domain bindings on both zones.
+- `CLOUDFLARE_ACCOUNT_ID` — account that owns both workers.
 - `CF_WX_API_TOKEN` — zone-scoped to `weathership.org`; used for DNS
   record management on that zone (e.g., the one-time apex cleanup).
 

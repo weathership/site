@@ -30,8 +30,9 @@ just bootstrap              # pnpm install + uv sync + brand-render
 just web-dev                # Astro dev server on http://localhost:4321
 just web-preview            # wrangler dev (after `just web-build`) on :8787
 just behave                 # BDD against $WEATHERSHIP_URL (default :8787)
-just web-deploy             # → dev (weathership.zndx.org)
-just web-release            # → production (weathership.org)
+just secrets-import-env     # once: copy Cloudflare keys into gitignored .env
+just web-deploy             # → dev (weathership.zndx.org), via secretspec
+just web-release            # → production (weathership.org), via secretspec
 just docs-serve             # engineering docs at http://localhost:3000
 ```
 

@@ -8,6 +8,17 @@ inputs:
       nixpkgs:
         follows: nixpkgs
 
+# Secrets: DECLARED in secretspec.toml, PROVIDED per environment.
+# dotenv (.env) is the low-friction local default (gitignored).
+# Same Cloudflare names wrangler already uses. Switch per machine/CI:
+#   devenv --secretspec-provider env shell
+#   secretspec run -- just web-release
+# See docs/current/src/operations/secrets.md
+secretspec:
+  enable: true
+  provider: dotenv
+  profile: default
+
 # If you're using non-OSS software, you can set allowUnfree to true.
 # allowUnfree: true
 

@@ -41,6 +41,10 @@ infrastructure concern set once per environment.
 
 ## API tokens used
 
+Declared in `secretspec.toml`; see [Secrets](./secrets.md). Run
+one-off API calls under `secretspec run --` so the values come from
+the provider instead of an ambient shell.
+
 - **`CLOUDFLARE_API_TOKEN`** — account-scoped token used by `wrangler
   deploy` to upload Worker code and by the workers/domains API to
   manage custom-domain bindings on both zones.
