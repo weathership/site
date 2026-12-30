@@ -18,8 +18,11 @@ that keeps watch on the way there.
 ## Tagline
 
 > He who saw the Deep, the country's foundation,
+> He who saw what was secret, discovered what was hidden,
+> He came a far road, was weary, found peace,
+> and set all his labours on a tablet of stone.
 
-*Epic of Gilgamesh*, Tablet I, translated by Andrew George.
+*Epic of Gilgamesh*, Tablet I, after Andrew George.
 
 ## Mission
 
