@@ -18,9 +18,6 @@ that keeps watch on the way there.
 ## Tagline
 
 > He who saw the Deep, the country's foundation,
-> who knew the proper ways, was wise in everything!
-> Gilgamesh, who saw the Deep, the country's foundation,
-> who knew the proper ways, was wise in everything!
 
 *Epic of Gilgamesh*, Tablet I, translated by Andrew George.
 
