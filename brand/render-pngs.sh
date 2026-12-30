@@ -50,7 +50,7 @@ render favicon/favicon.svg 180 favicon/apple-touch-icon-180.png
 
 echo "Rendering social PNGs"
 render_wh social/og.svg 1200 630 social/og.png
-render_wh social/og.svg 1200 1200 social/og-square.png
+render_wh social/og-square.svg 1200 1200 social/og-square.png
 render_wh social/twitter-banner.svg 1500 500 social/twitter-banner.png
 render_wh social/avatar.svg 400 400 social/avatar-400.png
 

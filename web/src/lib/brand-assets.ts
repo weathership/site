@@ -131,7 +131,7 @@ export const SOCIAL_ASSETS: SocialAsset[] = [
   {
     id: "og",
     name: "OpenGraph card",
-    description: "Default OG / Twitter Card image. Used when this site is shared anywhere.",
+    description: "Default OG / Twitter Card image. Monochrome mark and wordmark on ink.",
     width: 1200,
     height: 630,
     svg: "/brand/social/og.svg",
@@ -140,16 +140,16 @@ export const SOCIAL_ASSETS: SocialAsset[] = [
   {
     id: "og-square",
     name: "OG square (1:1)",
-    description: "Square crop for LinkedIn, Mastodon, and other 1:1 share contexts.",
+    description: "Square card for LinkedIn, Mastodon, and other 1:1 share contexts. Own frame, not a crop of the wide card.",
     width: 1200,
     height: 1200,
-    svg: "/brand/social/og.svg",
+    svg: "/brand/social/og-square.svg",
     png: "/brand/social/og-square.png",
   },
   {
     id: "twitter-banner",
     name: "Twitter / X banner",
-    description: "Profile banner. Mark left, wordmark, tagline; wind chevrons trailing right.",
+    description: "Profile banner. Monochrome mark and wordmark, centered.",
     width: 1500,
     height: 500,
     svg: "/brand/social/twitter-banner.svg",
