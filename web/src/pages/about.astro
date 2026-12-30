@@ -98,13 +98,17 @@ import Base from "../layouts/Base.astro";
     </dl>
 
     <h2>Origin</h2>
-    <p>
-      A <em>weather ship</em> was once a vessel stationed in open ocean
-      for the express purpose of gathering atmospheric data — a
-      floating instrument that turned uncertainty into signal so the
-      ships following behind could plan their crossing. Signals plays
-      that role for the rest of the fleet.
-    </p>
+    <blockquote>
+      <p>
+        He who saw the Deep, the country's foundation,<br />
+        who knew the proper ways, was wise in everything!<br />
+        Gilgamesh, who saw the Deep, the country's foundation,<br />
+        who knew the proper ways, was wise in everything!
+      </p>
+      <footer>
+        <cite>Epic of Gilgamesh</cite>, Tablet I, translated by Andrew George.
+      </footer>
+    </blockquote>
     <p>
       weathership was started by Ryan Hill in 2026 to hold related
       engineering threads under one umbrella. The projects predate the
@@ -145,6 +149,21 @@ import Base from "../layouts/Base.astro";
     }
     .values dd {
       margin: 4px 0 0;
+      color: var(--ws-storm);
+    }
+    blockquote {
+      margin: 1.25em 0 1.75em;
+      padding: 0 0 0 1.1em;
+      border-left: 2px solid var(--ws-fog);
+    }
+    blockquote p {
+      margin: 0;
+      font-size: 18px;
+      line-height: 1.45;
+    }
+    blockquote footer {
+      margin-top: 0.8em;
+      font-size: 14px;
       color: var(--ws-storm);
     }
   </style>

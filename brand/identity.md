@@ -17,19 +17,12 @@ that keeps watch on the way there.
 
 ## Tagline
 
-> we who saw the deep.
+> He who saw the Deep, the country's foundation,
+> who knew the proper ways, was wise in everything!
+> Gilgamesh, who saw the Deep, the country's foundation,
+> who knew the proper ways, was wise in everything!
 
-The line echoes the opening of the Epic of Gilgamesh, which addresses
-its king as *"He who saw the Deep"* — the one who plunged into the
-abyss, read its conditions, and returned with hard-won truth.
-weathership stations itself in the data ocean for the same reason:
-to read what's actually out there, not what's comfortable.
-
-The form is **plural** and **lowercase**. weathership is a collective
-— many people, many crossings — and the lowercase matches the wordmark.
-The line carries a second reading ("our name is legion, for we are
-many") that fits an open-source crew. The singular *"He who saw the
-deep."* is the literary source we're honoring, not the form we use.
+*Epic of Gilgamesh*, Tablet I, translated by Andrew George.
 
 ## Mission
 
